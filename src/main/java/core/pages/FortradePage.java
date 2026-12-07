@@ -110,7 +110,7 @@ public class FortradePage extends BasePage {
     @FindBy(xpath = "//div[@class='flex-shrink-0']")
     public WebElement iirocLogo;
 
-    @FindBy(xpath = "//form/p")
+    @FindBy(xpath = "//form//div//p")
     public WebElement textUnderForm;
 
     @FindBy(xpath = "//label[@class='input-wrapper error-wrapper' and @for='FirstName']")
