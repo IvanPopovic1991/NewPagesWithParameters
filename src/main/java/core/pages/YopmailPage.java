@@ -8,9 +8,6 @@ import org.openqa.selenium.*;
 import org.openqa.selenium.support.FindBy;
 import org.testng.Assert;
 
-import java.awt.*;
-import java.awt.event.KeyEvent;
-
 import static core.actions.ElementActions.getText;
 
 public class YopmailPage extends BasePage {
@@ -18,8 +15,8 @@ public class YopmailPage extends BasePage {
     @FindBy(xpath = "//input[@class='ycptinput']")
     public WebElement search;
 
-    @FindBy(xpath = "//div[@id='refreshbut']")
-    public WebElement goBtn;
+    @FindBy(xpath = "//button[@class='yp-primary']")
+    public WebElement openInbox;
 
     @FindBy(xpath = "//iframe[@id='ifinbox']")
     public WebElement inboxFrame;
@@ -118,7 +115,7 @@ public class YopmailPage extends BasePage {
     public void findEmail(String emailValue) {
         acceptConsentIfPresent();
         ElementActions.type(search, emailValue, "search input");
-        ElementActions.click(goBtn, "go button");
+        ElementActions.click(openInbox, "go button");
         WaitUtil.waitForCondition(driver -> {
                     try {
                         driver.switchTo().defaultContent();
@@ -184,7 +181,7 @@ public class YopmailPage extends BasePage {
     public void findEmailKapitalRS(String emailValue) {
         acceptConsentIfPresent();
         ElementActions.type(search, emailValue, "search input");
-        ElementActions.click(goBtn, "go button");
+        ElementActions.click(openInbox, "go button");
         WaitUtil.waitForCondition(driver -> {
                     try {
                         driver.switchTo().defaultContent();
