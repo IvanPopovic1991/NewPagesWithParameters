@@ -12,7 +12,7 @@ import static core.actions.ElementActions.getText;
 
 public class YopmailPage extends BasePage {
 
-    @FindBy(xpath = "//input[@class='ycptinput']")
+    @FindBy(xpath = "//input[@id='yp-name']")
     public WebElement search;
 
     @FindBy(xpath = "//button[@class='yp-primary']")
