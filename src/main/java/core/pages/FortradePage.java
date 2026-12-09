@@ -215,7 +215,7 @@ public class FortradePage extends BasePage {
     @FindBy(xpath = /*"//div/input[@name='Token4']"*/ "(//div[@class='tokenDigits']/span)[5]")
     public WebElement fifththSmsTokenField;
 
-    @FindBy(xpath = /*"//div/input[@name='Token3']"*/ "(//div[@class='tokenDigits']/span)[5]")
+    @FindBy(xpath = /*"//div/input[@name='Token3']"*/ "(//div[@class='tokenDigits']/span)[6]")
     public WebElement sixthSmsTokenField;
 
     @FindBy(xpath = "//div/span[@class='smsErrorMessage']")
