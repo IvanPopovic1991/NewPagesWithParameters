@@ -9,12 +9,16 @@
         <listener class-name="core.listeners.TestListener"/>
     </listeners>
 
-    <test name="Test cases - Trade Codex Pro dark Kp Sr - KapitalRS - FSC regulation">
+    <test name="Test cases - Pro dark sr - KapitalRS - FSC regulation">
         <parameter name="regulation" value="fsc"/>
         <parameter name="countryCode" value="381"/>
         <parameter name="tag" value="?regulation=fsc&amp;regtest=true"/>
         <classes>
-            <class name="tests.TestsKapitalRS.TraderCodexProDarkNobKpSr"/>
+            <class name="tests.TestsKapitalRS.FxCriticsProDarkNobKpSr">
+                <methods>
+                    <include name="wrongCodeCannotBeSubmittedTest"/>
+                </methods>
+            </class>
         </classes>
     </test>
 
