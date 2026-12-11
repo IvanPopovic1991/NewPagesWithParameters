@@ -10,12 +10,12 @@
         <listener class-name="core.listeners.RegulationMethodInterceptor"/>
     </listeners>
 
-    <test name="Test cases - Gold fsc en - FortradeR - FSC regulation">
+    <test name="Test cases - AI Lps Silver En - FortradeR - FSC regulation">
         <parameter name="regulation" value="fsc"/>
         <parameter name="countryCode" value="389"/>
         <parameter name="tag" value="?regulation=fsc&amp;regtest=true"/>
         <classes>
-            <class name="tests.TestsFortradeR.GoldFscEn"/>
+            <class name="tests.TestsFortradeR.AiLpsSilverEn"/>
         </classes>
     </test>
 
