@@ -215,6 +215,14 @@ public class FortradeRPage extends BasePage {
     @FindBy(xpath = /*"//div/input[@name='Token3']"*/ "(//div[@class='tokenDigits']/span)[4]")
     public WebElement fourthSmsTokenField;
 
+    @FindBy(xpath = /*"//div/input[@name='Token3']"*/ "(//div[@class='tokenDigits']/span)[5]")
+    public WebElement fifthSmsTokenField;
+
+    @FindBy(xpath = /*"//div/input[@name='Token3']"*/ "(//div[@class='tokenDigits']/span)[6]")
+    public WebElement sixthSmsTokenField;
+
+
+
     @FindBy(xpath = "//div/span[@class='smsErrorMessage']")
     public WebElement smsFieldsErrorMessage;
 
@@ -656,6 +664,8 @@ public class FortradeRPage extends BasePage {
         assertBorderColor(secondSmsTokenField, "border-color", TestData.redBorderColor);
         assertBorderColor(thirdSmsTokenField, "border-color", TestData.redBorderColor);
         assertBorderColor(fourthSmsTokenField, "border-color", TestData.redBorderColor);
+        assertBorderColor(fifthSmsTokenField, "border-color", TestData.redBorderColor);
+        assertBorderColor(sixthSmsTokenField, "border-color", TestData.redBorderColor);
     }
 
     public void checkEditPencilButton(){
