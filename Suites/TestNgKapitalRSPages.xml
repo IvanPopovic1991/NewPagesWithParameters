@@ -16,7 +16,14 @@
         <classes>
             <class name="tests.TestsKapitalRS.FxCriticsProDarkNobKpSr">
                 <methods>
-                    <include name="wrongCodeCannotBeSubmittedTest"/>
+                    <include name="checkNumberIplValue"/>
+                    <include name="checkDivByZeroIplValue"/>
+                </methods>
+            </class>
+            <class name="tests.TestsKapitalRS.FxCriticsProDarkKpSr">
+                <methods>
+                    <include name="checkNumberIplValue"/>
+                    <include name="checkDivByZeroIplValue"/>
                 </methods>
             </class>
         </classes>
