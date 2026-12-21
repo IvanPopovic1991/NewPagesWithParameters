@@ -221,7 +221,7 @@ public class FortradePage extends BasePage {
     @FindBy(xpath = "//div/span[@class='smsErrorMessage']")
     public WebElement smsFieldsErrorMessage;
 
-    @FindBy(xpath = "//div/input[@id='Details-Edit-Btn']")
+    @FindBy(xpath = "//button[@id='Details-Edit-Btn']")
     public WebElement editPencilButton;
 
     @FindBy(xpath = "//div[@id='stickyHeader']/div/div[2]/div/strong")
@@ -690,7 +690,7 @@ public class FortradePage extends BasePage {
             }
             break;
             case "cysec": {
-                text = "CySEC/Privacy_Policy" + language + ".pdf";
+                text = "CYSEC/Privacy_Policy" + language + ".pdf";
             }
             break;
             case "dfsa": {
@@ -796,7 +796,7 @@ public class FortradePage extends BasePage {
             }
             break;
             case "cysec": {
-                text = "CySEC/Privacy_Policy" + language + ".pdf";
+                text = "CYSEC/Privacy_Policy" + language + ".pdf";
             }
             break;
             case "iiroc": {

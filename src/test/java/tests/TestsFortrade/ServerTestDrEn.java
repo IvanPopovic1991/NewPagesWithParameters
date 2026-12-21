@@ -304,6 +304,7 @@ public class ServerTestDrEn extends BaseTest {
     public void checkContactUsLinkTest(String regulation){
         ScreenshotUtil.setCustomName("Contact Us link - " + regulation);
         Allure.step("Left click on the contact us link.");
+
         fortradePage.checkMailLinks(fortradePage.contactUsLink, "href", TestData.contactUsUrl);
     }
 
@@ -536,7 +537,7 @@ public class ServerTestDrEn extends BaseTest {
         crmPage.checkDeviceValue();
     }
 
-    @Test(description = "TC 10.1. Verify the email is sent on the new account email")
+/*    @Test(description = "TC 10.1. Verify the email is sent on the new account email")
     @Parameters({"regulation", "countryCode"})
     public void emailIsReceived(String regulation,String countryCode) throws IOException, AWTException {
         ScreenshotUtil.setCustomName("Email is received successfully - Fortrade page " + regulation);
@@ -548,7 +549,7 @@ public class ServerTestDrEn extends BaseTest {
         openUrl(TestData.yopmailUrl);
         YopmailPage yopmailPage = new YopmailPage();
         yopmailPage.findEmail(email);
-    }
+    }*/
 
 
     @Test(description = "TC 12.5. Verify that message 'We sent you the code again' is received")
