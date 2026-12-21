@@ -10,8 +10,7 @@
     </listeners>
 
     <suite-files>
-        <suite-file path="TestNgBrokerViews.xml"/>
-        <suite-file path="TestNgKapitalRSPages.xml"/>
+        <suite-file path="TestNgFortradePages.xml"/>
     </suite-files>
 
 </suite>
